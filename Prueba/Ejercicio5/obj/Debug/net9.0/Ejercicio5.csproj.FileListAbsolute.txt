@@ -1,0 +1,15 @@
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\bin\Debug\net9.0\Ejercicio5.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\bin\Debug\net9.0\Ejercicio5.deps.json
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\bin\Debug\net9.0\Ejercicio5.runtimeconfig.json
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\bin\Debug\net9.0\Ejercicio5.dll
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\bin\Debug\net9.0\Ejercicio5.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.AssemblyInfoInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.AssemblyInfo.cs
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.csproj.CoreCompileInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.sourcelink.json
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.dll
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\refint\Ejercicio5.dll
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\Ejercicio5.genruntimeconfig.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Prueba\Ejercicio5\obj\Debug\net9.0\ref\Ejercicio5.dll
