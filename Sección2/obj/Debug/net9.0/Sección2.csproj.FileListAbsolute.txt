@@ -1,0 +1,15 @@
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\bin\Debug\net9.0\Sección2.exe
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\bin\Debug\net9.0\Sección2.deps.json
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\bin\Debug\net9.0\Sección2.runtimeconfig.json
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\bin\Debug\net9.0\Sección2.dll
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\bin\Debug\net9.0\Sección2.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.AssemblyInfoInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.AssemblyInfo.cs
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.csproj.CoreCompileInputs.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.sourcelink.json
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.dll
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\refint\Sección2.dll
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.pdb
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\Sección2.genruntimeconfig.cache
+C:\Users\zeled\OneDrive\Documentos\PROGRAMACIÓN\CS IIS\Sección2\obj\Debug\net9.0\ref\Sección2.dll
